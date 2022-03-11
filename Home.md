@@ -1,1 +1,4 @@
-Welcome to the SDP_2022-Vibester wiki!
+# Welcome to the SDP_2022-Vibester wiki!
+### Here are our Sprint Meeting transcript:
+- [Sprint 1](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-1)
+- [Sprint 2](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-2)
