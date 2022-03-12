@@ -1,6 +1,7 @@
 Meeting transcripts for week 1:
 
 Monday, 28.02.2022:
+
     Completed:
         User stories.
         Sorting stories by priority.
