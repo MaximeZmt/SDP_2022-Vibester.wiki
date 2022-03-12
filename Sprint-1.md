@@ -19,8 +19,13 @@ Monday, 28.02.2022:
         Keep highest scores instead of most recent.
 
 Wednesday, 02.03.2022:
-
     Completed:
-        Assigned task for next week
-        Completed the user stories
-        Discuss about CI and finish setup repo
+        Assigned tasks for Sprint 1.
+        Further sorted out the user stories.
+        Discussed about CI and finished setting up the repository.
+
+    In Progress:
+        Have each team member work on a PR to understand the procedure.
+
+    Extras:
+        Solved issues some members were having with Android Studio.
