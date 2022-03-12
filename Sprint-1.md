@@ -20,6 +20,8 @@ Monday, 28.02.2022:
         Keep highest scores instead of most recent.
 
 Wednesday, 02.03.2022:
+
+
     Completed:
         Assigned tasks for Sprint 1.
         Further sorted out the user stories.
