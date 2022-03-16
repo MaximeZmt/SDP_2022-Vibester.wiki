@@ -1,5 +1,5 @@
 ## Arda: 
-I implemented the feature which allows the user to see the stats they have acquired during the game mode, and show which songs they have failed to guess. It was a fascinating experience which allowed me to learn more about Kotlin and how different acitivities interact with each other.
+I implemented the feature which allows the user to see the stats the app has tracked during the game mode, and show which songs they have failed to guess. It was a fascinating experience which allowed me to learn more about Kotlin and how different acitivities interact with each other.
 
 I lost some time minding the details, both about the UI design and some small-time implementation issues. Looking back, I should have marked them with a FIXME and moved on, and fixed those issues when the time was right.
 
