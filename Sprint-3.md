@@ -4,8 +4,12 @@
 ## Laurynas:
 ...
 
-## Maxime: 
-...
+## Maxime: (draft)
+I implemented the typing game task. It was an exciting task, but too challenging to test. I've lost a lot of time on it. 
+
+In hindsight, I should take a smaller task for the next time.
+
+On a positive note, we've reached a great milestone in the project with a well-designed asynchronous activity that allows the user to type its guess and help him with the automatic suggestions feature. (Stability with the API may be still improved)
 
 ## Kamila: 
 ...
