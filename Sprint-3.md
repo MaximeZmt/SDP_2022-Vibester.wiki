@@ -8,7 +8,7 @@ Although I learned a lot, I should have picked a smaller task.
 ## Laurynas:
 ...
 
-## Maxime: (draft)
+## Maxime: 
 I implemented the typing game task. It was an exciting task, but too challenging to test. I've lost a lot of time on it. 
 
 In hindsight, I should take a smaller task for the next time.
