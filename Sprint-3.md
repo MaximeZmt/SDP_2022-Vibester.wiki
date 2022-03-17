@@ -16,7 +16,11 @@ In hindsight, I should take a smaller task for the next time.
 On a positive note, we've reached a great milestone in the project with a well-designed asynchronous activity that allows the user to type its guess and help him with the automatic suggestions feature. (Stability with the API may be still improved)
 
 ## Kamila: 
-...
+I had two tasks this sprint: find API to fetch songs by tag and explore why Gradle does not work. I have found the Lastfm API to fetch songs by a specific tag and successfully used it in our app. This task was time-consuming, I did not manage to do my seconds task. Besides, we found a bug in Lastfm API.
+
+In hindsight, I should be more specific on time, so I can manage all my tasks.
+
+On a positive note, I feel much more confident about my code. The code quality improve, I do understand testing part more, so I am happy about it.
 
 ## Margaux: 
 ...
