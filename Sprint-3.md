@@ -3,7 +3,7 @@ I implemented the feature which allows the user to see the stats the app has tra
 
 I was unable to finish all my tasks due to these issues, which took a lot of time to look into.
 
-I am hoping to recover from this situation as soon as possible.
+Although I learned a lot, I should have picked a smaller task.
 
 ## Laurynas:
 ...
