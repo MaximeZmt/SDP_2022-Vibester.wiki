@@ -16,11 +16,11 @@ In hindsight, I should take a smaller task for the next time.
 On a positive note, we've reached a great milestone in the project with a well-designed asynchronous activity that allows the user to type its guess and help him with the automatic suggestions feature. (Stability with the API may be still improved)
 
 ## Kamila: 
-I had two tasks this sprint: find API to fetch songs by tag and explore why Gradle does not work. I have found the Lastfm API to fetch songs by a specific tag and successfully used it in our app. This task was time-consuming, I did not manage to do my seconds task. Besides, we found a bug in Lastfm API.
+I had two tasks this sprint: find API to fetch songs by tag and explore why Gradle does not work. I have found the Lastfm API to fetch songs by a specific tag and successfully used it in our app. This task was time-consuming, I did not manage to do my seconds task. Besides, we found a bug in Lastfm API. 
 
-In hindsight, I should be more specific on time, so I can manage all my tasks.
+In hindsight, I should be more specific on time, so I can manage all my tasks. Also, I wish Cirrus worked correctly.
 
-On a positive note, I feel much more confident about my code. The code quality improve, I do understand testing part more, so I am happy about it.
+On a positive note, I feel much more confident about my code. The code quality improve, I do understand testing part more, so I am happy about it. 
 
 ## Margaux: 
 ...
@@ -30,4 +30,8 @@ My original task was to find and implement a speech recognition API, then I disc
 I have a minor task about setup the color theme for the app, too. But that one is not very important now and since I already had enough hours of work for this sprint, I decided not to do it.
 
 ## Overall team: 
-...
+This week we did not manage to solve all the tasks as planned. The main reason was internal issues with Cirrus and Github. It look a lot of energy and time trying to fix it, and reruning checks for PRs. Nevertheless, we managed to implement important features, and do a great job in general.
+
+Our meeting are organized better. We are more efficient and straight to the point. Compared to last sprint, I feel everyone has a clear understanding of what to do and how to do. 
+
+However, we should better work on our time estimation. We have to take into the account the time we spend on github and CI.
