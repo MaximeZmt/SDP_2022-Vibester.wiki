@@ -1,9 +1,9 @@
 ## Arda: 
-I implemented the feature which allows the user to see the stats the app has tracked during the game mode, and shows to the user which songs they have failed to guess. It was a fascinating experience which allowed me to learn more about Kotlin and how different activities interact with each other.
+I implemented the feature which allows the user to see the stats the app has tracked during the game mode, and shows to the user which songs they have failed to guess. There were tons of unexpected issues, mainly with passing information along intents, and recovering resources on non-app classes for testing purposes.
 
-I lost some time minding the details, both about the UI design and some small-time implementation issues. Looking back, I should have marked them with a FIXME and moved on, and fixed those issues when the time was right.
+I was unable to finish all my tasks due to these issues, which took a lot of time to look into.
 
-Despite my time loss, I believe I have learned things that will prove to be useful for this project in the future.
+I am hoping to recover from this situation as soon as possible.
 
 ## Laurynas:
 ...
