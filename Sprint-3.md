@@ -6,7 +6,11 @@ I was unable to finish all my tasks due to these issues, which took a lot of tim
 Although I learned a lot, I should have picked a smaller task.
 
 ## Laurynas:
-...
+I finished testing and implementing the sing in with email/password or google. Added some validation so that incorrect inputs would not break the program. Implemented ability to change for a use its' name and handle
+
+I was not able to fully finish the task of linking user authentication with the profiles because of small bugs and catching up with last weeks task.
+
+The takeaway from this week was I improved my code quality but my estimation of how long tasks will take is still lacking. Will try to improve for the upcoming week.
 
 ## Maxime: 
 I implemented the typing game task. It was an exciting task, but too challenging to test. I've lost a lot of time on it. 
