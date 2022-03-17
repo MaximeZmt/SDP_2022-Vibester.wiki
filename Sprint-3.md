@@ -27,7 +27,12 @@ In hindsight, I should be more specific on time, so I can manage all my tasks. A
 On a positive note, I feel much more confident about my code. The code quality improve, I do understand testing part more, so I am happy about it. 
 
 ## Margaux: 
-...
+
+I finished my task of fixing the issue of the untestable popup: I replaced it with an Espresso-testable layout, and this allowed me to reach 100% coverage. I also started my second task (implementing the logic of the scores update for the buzzer game screen), however I haven't had the time to test it. The popup fixing task from before indeed took a lot more time than expected due to issues with the CI and androidStudio.
+
+In hindsight, I should have started the second task earlier on in the sprint, instead of spending too much time looking into technical issues.
+
+On a positive note, these tasks helped me learn more about certain features of UI layouts and how to connect UI code to logic classes.
 
 ## Jiabao: 
 My original task was to find and implement a speech recognition API, then I discovered Android has a built-in class for it so I moved on to the lyric API. I first find one but it doesn't work as expected after spending some time on it, therefore I switch to another one. I implement the class and the tests, I got some problems with CI, sometimes the CI cannot build, sometimes it failed on some wired checks or because of my tests. But I got it works in the end.
