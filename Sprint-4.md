@@ -20,7 +20,8 @@ Was absent on Wednesday from the scrum meeting due to military duty.
 ...
 
 ## Jiabao: 
-I implemented the activity using android SpeechRecognizer to tell if the input text from the player belongs to the lyrics of a given song in a reasonable duration. However, I failed to test it after a long time searching. I tried to mock/stub the SpeechRecognizer, I tried to mock the results from it, I tried with java Reflection and Mockito but none of them works.
+I implemented the activity using android SpeechRecognizer to tell if the input text from the player belongs to the lyrics of a given song in a reasonable duration. I also test the recognizer on music and found it doesn't work well.
+However, I had trouble testing my code mainly because I can't find a way to mock/stub the SpeechRecognizer. I managed to test the other (private) functions with the help of Maxime and Arda, but still can't get the 80% coverage requirement.
 
 ## Overall team: 
 ...
