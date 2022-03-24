@@ -4,7 +4,7 @@ This week, I was able to solve an issue I've been having since the previous spri
 One part took slightly longer while the other took slightly shorter than I expected, roughly equaling out. Not underestimating the task by the looks of it proved useful in estimating the time I need to complete it.
 
 ## Laurynas:
-...
+This week I was working on storing and reading data from the database(firebase), at first it seem rather easy but later on I ran into some issues converting read data to a class we created. After spending some time looking at good practices and advice how to query database I realised that our class structure is a bit incorrect so I will work on that next week.
 
 ## Maxime: 
 I've done significant refactoring on the existing codebase. This is a good time investment to avoid losing time later in the semester.
@@ -27,4 +27,4 @@ I will look further into these issues during the next sprint as I had already do
 I implemented the activity using android SpeechRecognizer to tell if the input text from the player belongs to the lyrics of a given song in a reasonable duration. However, I failed to test it after a long time searching. I tried to mock/stub the SpeechRecognizer, I tried to mock the results from it, I tried with java Reflection and Mockito but none of them works.
 
 ## Overall team: 
-...
+The team worked well overall, we helped each other after scrum meetings and discussed issues we were facing. Our estimation got better but there is some room to improve for example with severely underestimated task where we didn't have experience (Managing the database and testing Speech recognition)
