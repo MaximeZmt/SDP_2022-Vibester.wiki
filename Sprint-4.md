@@ -1,5 +1,7 @@
 ## Arda: 
-...
+This week, I was able to solve an issue I've been having since the previous sprint. I believe solving this issue this early will have a positive and considerable impact on the development. I was also able to find a roundabout way of testing certain things in the UI, which sometimes requires access to resources. 
+
+One part took slightly longer while the other took slightly shorter than I expected, roughly equaling out. Not underestimating the task by the looks of it proved useful in estimating the time I need to complete it.
 
 ## Laurynas:
 ...
