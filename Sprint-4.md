@@ -17,7 +17,7 @@ Was absent on Wednesday from the scrum meeting due to military duty.
 ...
 
 ## Margaux: 
-This week, I tried to connect together the setup screen and the game screen of the local game, but there are some issues persisting with the transfer of player names from the setup screen to the game screen which I haven't yet found the cause of.
+This week, I tried to connect together the setup screen and the game screen of the local game. I wrote some tests for this and will try to write more comprehensive ones during the next sprint.
 
 I also wrote the tests for the score updating logic and tried to connect it to the game screen, but the class seems to be stuck in an infinite loop and I don't know how to fix it, even after looking into it for some time.
 
