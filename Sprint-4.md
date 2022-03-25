@@ -14,7 +14,7 @@ Some files were difficult to refactor, knowing that there were some pieces of co
 Was absent on Wednesday from the scrum meeting due to military duty.
 
 ## Kamila: 
-...
+This week I was able to implement my tasks. But I started having problems with my environment and was not able to finish them because the tests were not running successfully locally (not main branch not mine). I spent a lot of time debugging the UI as well as my Android Studio:( Hopefully, I can fix it and push my game.
 
 ## Margaux: 
 This week, I tried to connect together the setup screen and the game screen of the local game. I wrote some tests for this and will try to write more comprehensive ones during the next sprint.
