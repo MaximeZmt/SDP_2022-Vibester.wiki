@@ -9,6 +9,8 @@ This week I've updated all the UI of the app in a coherent way (except the tempo
 
 I've also done a final version of the logo (was a draft previously) and updated it in the app.
 
+Finally I've updated the ReadMe and added badged with our API status (Would be useful in the future to spot API downtime as it was this week)
+
 ## Kamila: 
 ...
 
