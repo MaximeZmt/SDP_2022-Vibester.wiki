@@ -36,4 +36,5 @@ Everything went well this week.
 
 ## Overall team: 
 Since most of the team members had a midterm this week, we didn't have our meeting on Monday as usual and we focused more on code refactoring and improving what we already had instead of rushing into the next step. 
+
 Everything went pretty well, nobody encountered any big problem, we finished all the planned tasks and merged all the PRs, our time estimation is getting more accurate, too.
