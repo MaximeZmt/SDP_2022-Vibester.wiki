@@ -16,15 +16,17 @@ I've also done a final version of the logo (was a draft previously) and updated 
 I had no particular problem during this sprint. 
 
 ## Kamila: 
-This week I finished my last week PR with a solo typing game. The problem was that the activity was not destroyed correctly. So when the tests were running, the activity from solo game piled up messing with other activities. Since it was not clear from errors in Android Studio, it took a lot of time to solve the problem. As for this week task, I have connected the game with game ending screen, and did a small PR with some funcitonalities needed for my teammates.
+This week I finished my last week's PR with a solo typing game. The problem was that the activity was not destroyed correctly. So when the tests were running, the activity from solo game piled up messing with other activities. Since it was not clear from errors in Android Studio, it took a lot of time to solve the problem. As for this week task, I have connected the game with game ending screen, and did a small PR with some functionalities needed for my teammates.
 
-After the destroying activity was done, my tasks went smooth and without problems.
+After the destroying activity was done, my tasks went smoothly and without problems.
 
 ## Margaux: 
 ...
 
 ## Jiabao: 
-...
+I finished my planned task in advance. (I still haven’t received any answer to my question related to microphones, so I couldn’t test that part). Then I did some refactoring and code reformat in another PR to have the 7h work.
+
+Everything went well this week.
 
 ## Overall team: 
 ...
