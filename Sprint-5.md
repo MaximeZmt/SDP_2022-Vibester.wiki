@@ -1,5 +1,9 @@
 ## Arda: 
-...
+This week I have implemented a simple difficulty system to the game types we are planning to have in our app. I integrated these changes on top of Maxime's to have consistent implementation details on the setup screen. 
+
+I was unable to do further than that, as I was busy with other projects, exams, and visa preparations.
+
+I had no particular blockers this week except the time constraints.
 
 ## Laurynas:
 ...
