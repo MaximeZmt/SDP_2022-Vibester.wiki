@@ -21,7 +21,11 @@ This week I finished my last week's PR with a solo typing game. The problem was 
 After the destroying activity was done, my tasks went smoothly and without problems.
 
 ## Margaux: 
-...
+This week, I fixed and merged the PR from last week: thanks to this, the local game screen can now receive and use dynamic input from the setup screen for the number of players and their names. I also fixed the score updating functionality for the local multiplayer game and finally managed to connect it to the UI.
+
+I haven't been able to test a few parts of the game screen's code due to the tests not finding certain layout elements: this did not impact the coverage too seriously (it was still over 80%), but I will look further into this issue next week.
+
+Other than that, I had no particular blockers during this week. I am happy that I finished all my tasks and estimated well the time I would need to complete them.
 
 ## Jiabao: 
 I finished my planned task in advance. (I still haven’t received any answer to my question related to microphones, so I couldn’t test that part). Then I did some refactoring and code reformat in another PR to have the 7h work.
