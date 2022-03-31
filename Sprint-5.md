@@ -8,7 +8,7 @@ I had no particular blockers this week except the time constraints.
 ## Laurynas:
 This week I deleted some unnecessary files that were created before linking our data to the firebase. I also linked authentication activity to profile activity and changed edit username and handle so that the changed would appear in the firebase.
 
-I wouldn't say I encountered any particular difficulties because after last week I had a good grasp of how the firebase works
+I wouldn't say I encountered any particular difficulties because after last week I had a good grasp of how the firebase works. I could've done more but I had some other thing to attend to and will make up for it next week.
 
 ## Maxime: 
 This week I've updated all the UI of the app in a coherent way (except the temporary one). They now all follow the same color palette and template. As a whole team it helps us to get a more final visual to what the app will look like and will help us in future implementation.
