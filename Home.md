@@ -6,3 +6,4 @@
 - [Sprint 4](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-4)
 - [Sprint 5](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-5)
 - [Sprint 6](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-6) (Current)
+- [Sprint 7](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7) (Future)
