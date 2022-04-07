@@ -6,7 +6,7 @@ I still managed to complete the bare minimum of my task with a decent test cover
 ## Laurynas:
 This week the 2 things that I did was refactoring authentication and database tests to use mock data and mock calls to firebase and implement a basic create user profile form on which I will improve over the next Sprint. For this, I set up an automatic dependency injector Hilt and a mocking library Mockk. For the basic user profile for now I just added 2 simple input fields(username and handle)
 
-I have spent a bit more time than expected because I needed to do some research on how to set up and use these new libraries(Hilt and Mockk) but in the long run, it was worth spending more time this week as now we can easily change other tests to use mocked data without creating extra interfaces.
+I have spent more time than expected because I needed to do some research on how to set up and use these new libraries(Hilt and Mockk) but in the long run, it was worth spending more time this week as now we can easily change other tests to use mocked data without creating extra interfaces.
 
 ## Maxime: 
 This week was difficult for me. First I had to get into firebase which was not an easy task to understand how it works (without breaking everything). In addition my task was conflicting with Laurynas one's.
