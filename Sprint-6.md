@@ -22,7 +22,11 @@ My teammates were very helpful! We have discussed/analyzed the internal logic be
  
 
 ## Margaux: 
-...
+This week, I could not start my work until quite late in the week because I needed to revise for a midterm.
+
+I refactored the scoring system in the buzzer game to give players a penalty if they guessed wrong, and I also added a check that a name is entered for every player when setting up a buzzer game. I also tried to add a layout displaying the name of the game's winner, but I removed this feature due to a bug in it I didn't know how to fix. 
+
+I had a lot of issues with gradle and the CI this week: the CI would fail random tests and at some point the JUnit version in the build.gradle changed to an outdated version despite me pulling the file from the main branch. As a result, I spent my 7 hours of work on my first task and the bugfixes that came from gradle and the CI, and did not have time to finish my second task (implementing a timer on the buzzer screen).
 
 ## Jiabao: 
 I managed to finish my task during the beginning of this sprint, which is to integrate "game" elements into the lyric games, so my teammates can later refactor the game setup and reduce the possible conflicts I introduced when extracting the common elements for the games. The lyric game is still a bit buggy, I need to reconsider some inner logic next week. But I am happy that my time prediction is perfect this week!
