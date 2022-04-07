@@ -21,7 +21,7 @@ My teammates were very helpful! We have discussed/analyzed the internal logic be
 ...
 
 ## Jiabao: 
-...
+I managed to finish my task during the beginning of this sprint, which is to integrate "game" elements into the lyric games, so my teammates can later refactor the game setup and reduce the possible conflicts I introduced when extracting the common elements for the games. The lyric game is still a bit buggy, I need to reconsider some inner logic next week. But I am happy that my time prediction is perfect this week!
 
 ## Overall team: (Draft)
 mocking library hilt, mockk -> dependency injection 
