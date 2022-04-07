@@ -33,12 +33,10 @@ I had a lot of issues with gradle and the CI this week: the CI would fail random
 ## Jiabao: 
 I managed to finish my task during the beginning of this sprint, which is to integrate "game" elements into the lyric games, so my teammates can later refactor the game setup and reduce the possible conflicts I introduced when extracting the common elements for the games. The lyric game is still a bit buggy, I need to reconsider some inner logic next week. But I am happy that my time prediction is perfect this week!
 
-## Overall team: (Draft)
+## Overall team:
 
 To sum up, as a team we've done a major step in our app.
 
-We've begun mocking up some test with mocking framework (Hilt as mocking library and mockk for dependency injection). It will improve our testing/CI stability.
+We've begun mocking up some tests with mocking framework (Hilt as mocking library and mockk for dependency injection). It will improve our testing/CI stability. We've also added features to download songs for future offline mode, a registration form to create an account, buttons to control the game flow between songs, and so on ...
 
-Otherwise We've added features to download songs for future offline mode, a registration form to create account, buttons to control the game flow betwen songs ...
-
-The sprint went fine, some of us experienced a lot of problem with CI (still; Test that passes locally but not on the CI). 
+The sprint went fine, some of us experienced a lot of problems with CI (still Tests that passes locally but not on the CI). 
