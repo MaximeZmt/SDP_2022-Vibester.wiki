@@ -11,7 +11,11 @@ I have spent a bit more time than expected because I needed to do some research 
 ## Maxime: 
 This week was difficult for me. First I had to get into firebase which was not an easy task to understand how it works (without breaking everything). In addition my task was conflicting with Laurynas one's.
 
-I had to make something robust that will stay even if the user close and shutdown the app.
+I had to make something robust to store the user profile across the app that will stay even if the user close and shutdown it.
+
+In hindsight I should have keep this task for another week where I could have better planned my work across the week and not keeping it for the end.
+
+Maybe I should Have settle first a smaller goal with firebase learning curve.
 
 ## Kamila: 
 This sprint was a little challenging but successful. I managed to do all my tasks. I have refactored/improved Game Setup with the common setting for games. Now the games&setting separation logic is clearer, typing game is added to main screen and testing are improved. I have also worked on improvement of typing game (better functionality, new buttons) and spotted problems/fixes for future.
