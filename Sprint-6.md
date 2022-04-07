@@ -8,10 +8,10 @@ This week the 2 things that I did was refactoring authentication and database te
 
 I have spent a bit more time than expected because I needed to do some research on how to set up and use these new libraries(Hilt and Mockk) but in the long run, it was worth spending more time this week as now we can easily change other tests to use mocked data without creating extra interfaces.
 
-
-
 ## Maxime: 
-...
+This week was difficult for me. First I had to get into firebase which was not an easy task to understand how it works (without breaking everything). In addition my task was conflicting with Laurynas one's.
+
+I had to make something robust that will stay even if the user close and shutdown the app.
 
 ## Kamila: 
 This sprint was a little challenging but successful. I managed to do all my tasks. I have refactored/improved Game Setup with the common setting for games. Now the games&setting separation logic is clearer, typing game is added to main screen and testing are improved. I have also worked on improvement of typing game (better functionality, new buttons) and spotted problems/fixes for future.
