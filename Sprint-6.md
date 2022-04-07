@@ -24,7 +24,7 @@ My teammates were very helpful! We have discussed/analyzed the internal logic be
  
 
 ## Margaux: 
-This week, I could not start my work until quite late in the week because I needed to revise for a midterm.
+This week, I could not start my work until after the weekend because I needed to revise for a midterm.
 
 I refactored the scoring system in the buzzer game to give players a penalty if they guessed wrong, and I also added a check that a name is entered for every player when setting up a buzzer game. I also tried to add a layout displaying the name of the game's winner, but I removed this feature due to a bug in it I didn't know how to fix. 
 
