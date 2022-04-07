@@ -1,5 +1,7 @@
 ## Arda: 
-...
+This week I was sick. I caught a cold on Friday or Saturday when I had to go out for personal reasons, and have been unable to do much until Wednesday. My team told me to take it easy, for which I am very grateful.
+
+I still managed to complete the bare minimum of my task with a decent test coverage, but I was hoping to do a bit extra work this week, which I was not able to do. Despite my health issues, I was thus able to spend 8 hours and complete my task successfully. The extra hour comes from some readings I have done on the subject when I was sick, in hopes that I would be able to get to the programming part of things faster when I would be able to work properly.
 
 ## Laurynas:
 ...
