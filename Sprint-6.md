@@ -4,9 +4,9 @@ This week I was sick. I caught a cold on Friday or Saturday when I had to go out
 I still managed to complete the bare minimum of my task with a decent test coverage, but I was hoping to do a bit extra work this week, which I was not able to do. Despite my health issues, I was thus able to spend 8 hours and complete my task successfully. The extra hour comes from some readings I have done on the subject when I was sick, in hopes that I would be able to get to the programming part of things faster when I would be able to work properly.
 
 ## Laurynas:
-.This week the 2 things that I did was refactoring authentication and database tests to use mock data and mock calls to firebase and implement a basic create user profile form on which I will improve over the next Sprint. For this, I set up an automatic dependency injector Hilt and a mocking library Mockk. For the basic user profile for now I just added 2 simple input fields(username and handle)
+This week the 2 things that I did was refactoring authentication and database tests to use mock data and mock calls to firebase and implement a basic create user profile form on which I will improve over the next Sprint. For this, I set up an automatic dependency injector Hilt and a mocking library Mockk. For the basic user profile for now I just added 2 simple input fields(username and handle)
 
-I have spent a bit more time than expected because I needed to do some research how to set up and use these new libraries(Hilt and Mockk) but  in the long it was worth spending more time this week as now we can easily change other tests to use mocked data without creating extra interfaces.
+I have spent a bit more time than expected because I needed to do some research on how to set up and use these new libraries(Hilt and Mockk) but in the long run, it was worth spending more time this week as now we can easily change other tests to use mocked data without creating extra interfaces.
 
 
 
