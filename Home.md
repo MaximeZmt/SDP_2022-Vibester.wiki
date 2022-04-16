@@ -11,7 +11,7 @@
 ### Project Documentation
 To Complete
 
-### Github Convention
+### Github Conventions
 To Complete
 
 ### Coding Conventions
