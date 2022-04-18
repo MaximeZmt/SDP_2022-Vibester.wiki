@@ -18,8 +18,6 @@ These are all related one to another. Currently, I've been doing a lot of readin
 
 I've done around 10h of work.
 
-My goal is to finish all of these until Friday the 29th
-
 ## Kamila: 
 I have successfully finished my tasks for this sprint. I have implemented a user search by the username, and the testing for it was successful. My time estimation was also correct. Also, I have fixed some small bugs in the Typing Game to make it more playable.
 
