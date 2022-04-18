@@ -7,14 +7,14 @@
 ## Maxime: 
 Reworking authentication: https://github.com/MaximeZmt/SDP_2022-Vibester/pull/180
 
-This Week I've been reworking the previous sprint with the shared preferences. I've meet a lot of problems with these in terms of synchronization. In addition I've seen that Firebase has some feature to implement offline caching that offers synchronization feature when the app is offline.
+This Week I've been reworking the previous sprint with the shared preferences. I've met a lot of problems with these in terms of synchronization. In addition I saw that Firebase has some feature to implement offline caching that offers synchronization feature when the app is offline.
 
 According to my three tasks for the coming weeks until the next meeting:
 - Refactor: Fix account ...
 - Connect Account creation/login ...
 - Updating user score after playing game 
 
-These are all related one to another. Currently, I've been doing a lot of reading and updating the codebase to prepare for future modifications. I've changed the user path according to whether the user is logged in or not. I've added a return button that will be duplicated in some other activities. I've updated our firebase API implementation. Finally I've updated some UI.
+These are all related one to another. Currently, I've done a lot of reading and updating the codebase to prepare for future modifications. I've changed the user path according to whether the user is logged in or not. I've added a return button that will be duplicated in some other activities. I've updated our firebase API implementation. Finally I've updated some UI.
 
 I've done around 10h of work. It will be continued.
 
