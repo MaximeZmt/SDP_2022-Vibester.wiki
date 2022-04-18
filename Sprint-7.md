@@ -2,7 +2,7 @@
 ...
 
 ## Laurynas:
-...
+I finished my task partially. Uploading to the database now works as intended but some more testing is needed and connecting it with the user profile is necessary. That I will do during the next spring for which I will work more because I'll have more time with no midterms. 
 
 ## Maxime: 
 Reworking authentication: https://github.com/MaximeZmt/SDP_2022-Vibester/pull/180
