@@ -10,7 +10,9 @@ Will be done on basis of two weeks. Need to review all firebase process and how 
 Go on Pr for more details
 
 ## Kamila: 
-... 
+I have successfully finished my tasks for this sprint. I have implemented a user search by the username, and the testing for it was successful. My time estimation was also correct. Also, I have fixed some small bugs in the Typing Game to make it more playable.
+
+I dont have any blockers. But there are some few implementation questions to discuss later. Example: how should we search for user: by handle, username, should we include uppercase/lowercase letters.
 
 ## Margaux: 
 ...
