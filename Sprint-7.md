@@ -6,8 +6,17 @@
 
 ## Maxime: 
 Reworking authentication: https://github.com/MaximeZmt/SDP_2022-Vibester/pull/180
-Will be done on basis of two weeks. Need to review all firebase process and how app is working to offer user a good user experience with login.
-Go on Pr for more details
+
+This Week I've been reworking the previous sprint with the shared preferences. I've meet a lot of problems with these in terms of synchronization. In addition I've seen that Firebase has some feature to implement offline caching that offers synchronization feature when the app is offline.
+
+According to my three tasks for the coming weeks until the next meeting:
+- Refactor: Fix account ...
+- Connect Account creation/login ...
+- Updating user score after playing game 
+These are all related one to another. Currently, I've been doing a lot of reading and updating the codebase to prepare for future modifications. I've changed the user path according to whether the user is logged in or not. I've added a return button that will be duplicated in some other activities. I've updated our firebase API implementation. Finally I've updated some UI.
+
+I've done around 10h of work.
+
 
 ## Kamila: 
 I have successfully finished my tasks for this sprint. I have implemented a user search by the username, and the testing for it was successful. My time estimation was also correct. Also, I have fixed some small bugs in the Typing Game to make it more playable.
