@@ -16,7 +16,7 @@ According to my three tasks for the coming weeks until the next meeting:
 
 These are all related one to another. Currently, I've been doing a lot of reading and updating the codebase to prepare for future modifications. I've changed the user path according to whether the user is logged in or not. I've added a return button that will be duplicated in some other activities. I've updated our firebase API implementation. Finally I've updated some UI.
 
-I've done around 10h of work.
+I've done around 10h of work. It will be continued.
 
 ## Kamila: 
 I have successfully finished my tasks for this sprint. I have implemented a user search by the username, and the testing for it was successful. My time estimation was also correct. Also, I have fixed some small bugs in the Typing Game to make it more playable.
