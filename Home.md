@@ -9,7 +9,7 @@
 - [Sprint 7](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7) (Current)
 
 ### Project Documentation
-To Complete
+- [Setup Google SignIn for debug purpose](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Setting-up-debug-for-Firebase-Auth-with-Google-Sign-In)
 
 ### Github Conventions
 To Complete
