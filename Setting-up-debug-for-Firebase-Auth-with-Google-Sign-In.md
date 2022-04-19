@@ -1,0 +1,36 @@
+Here are the steps to follow if you want to debug/use the Google Sign-In feature if you build the application.
+
+- Open your project in android studio.
+- First verify that "Do not build Gradle task list during Gradle Sync" is uncheck
+
+<img src=https://user-images.githubusercontent.com/61186830/164025372-eae2d3bd-df0b-4fa1-bd5e-08fe7829726c.png>
+<img src=https://user-images.githubusercontent.com/61186830/164048679-d869feb6-81f2-4380-af96-3f2551a34fcf.png width=800>
+
+- Gradle sync
+- Then Generate the signing report
+
+<img src=https://user-images.githubusercontent.com/61186830/164049430-73f216db-5869-4d85-acf3-a1fe07ed39dd.png>
+
+It will create an output like that:
+
+----
+
+Variant: debugAndroidTest
+
+Config: debug
+
+Store: [path]
+
+Alias: AndroidDebugKey
+
+MD5: [???]
+
+SHA1:  [???]
+
+SHA-256: [???]
+
+Valid until: Monday, 19 December 2050
+
+----
+
+- Finally copy the above SHA1 or SHA256 into the SHA certificate section of the app: [here](https://console.firebase.google.com/project/vibester-sdp/settings/general/android:ch.sdp.vibester)
