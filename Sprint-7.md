@@ -1,5 +1,5 @@
 ## Arda: 
-...
+This week I have not done much. I had 3 midterms until wednesday, and after that started Easter, which I had plans for. I was able to look up some information about my task and plan some parts of it out, however I wasn't able to code. I'm planning on catching up with my task towards the end of the week. 
 
 ## Laurynas:
 I finished my task partially. Uploading to the database now works as intended but some more testing is needed and connecting it with the user profile is necessary. That I will do during the next spring for which I will work more because I'll have more time with no midterms. 
