@@ -50,6 +50,6 @@ Merged:
 
 PR opened, but not merged yet:
 
-- Winner name displayed: the user can now see, under their own stats, the name of the player who won the game at the end of a buzzer game.
+- Winner name displayed: the user can now see, under their own stats, the name of the player who won the game at the end of a buzzer game. (edit 19/04 midday: merged)
 
 - Image selection and storage in Firebase: backend work preparing for the feature that will let the user select and save an image as a profile picture. The feature is only implemented in the Firebase for now but it will be connected to the profile screen in the next sprint.
