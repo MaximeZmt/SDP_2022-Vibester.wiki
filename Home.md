@@ -9,6 +9,9 @@
 - [Sprint 7](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7)
 - [Sprint 7.2](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7.2) (Current)
 
+### Bug List🐛
+- [🐛Click here to see the bug list 🐛](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Bugs%F0%9F%90%9B)
+
 ### Project Documentation
 - [Setup Google SignIn for debug purpose](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Setting-up-debug-for-Firebase-Auth-with-Google-Sign-In)
 
