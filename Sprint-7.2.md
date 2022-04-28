@@ -35,6 +35,6 @@ My original second task was to find an API that gives the melody of a song and i
 I didn't have any problems related to actual implementation.
 
 ## Overall team:
-This sprint went well for our team: we have all managed to merge some code and most of us have completely finished our sprint tasks. The communication between us was very good, even during the break. We have implemented user search and friend list, bettered the song download system, the scoreboard and the buzzer game, and started implementing a multiplayer online game mode.
+This sprint went well for our team: we have all managed to make a PR and most of us have completely finished our sprint tasks. The communication between us was very good, even during the break. We have implemented user search and friend list, bettered the song download system, the scoreboard and the buzzer game, and started implementing a multiplayer online game mode.
 
 We have also discussed whether we wanted to continue with two-week sprints or switch back to one-week sprints going forward. We decided by majority that one-week sprints were better, because they allow for more flexible planning of smaller sprint tasks and because it is more motivating to have a clear deadline every week.
