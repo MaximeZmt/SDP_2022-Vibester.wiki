@@ -1,5 +1,7 @@
 ## Arda: 
-...
+This week I believe I made up for the break I took during Easter. I ended up working mostly on download and related subjects, and making the code more robust. My biggest issue was the amount of time downloading some files take, which usually took about 2-3 minutes each, and have seen 5+ minutes multiple times. Due to having underestimated this, I ended up spending more time than expected on mainly testing. 
+
+My teammates were very understanding with my work performance during Easter, and very supportive when it came to helping.
 
 ## Laurynas:
 ...
