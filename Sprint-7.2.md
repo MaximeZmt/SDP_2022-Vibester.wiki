@@ -6,8 +6,10 @@ My teammates were very understanding with my work performance during Easter, and
 ## Laurynas:
 ...
 
-## Maxime: 
-...
+## Maxime: (DRAFT)
+This is related to my PR:  [Refactor Auth + Going Forward](https://github.com/MaximeZmt/SDP_2022-Vibester/pull/190)
+
+
 
 ## Kamila: 
 I have managed to finish the tasks for this sprint. I have spent a little more time than expected. My biggest task was implementing user search and adding users as friends. There are some bugs in it that will be fixed in the next PR. I have also fixed some testing part and improved the coverage. 
