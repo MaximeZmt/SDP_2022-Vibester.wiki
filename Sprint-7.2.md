@@ -17,7 +17,10 @@ I have managed to finish the tasks for this sprint. I have spent a little more t
 Even though it was a two week sprint, we had a nice communication in the team and we were able to help each other.
 
 ## Margaux: 
-...
+
+I have not managed to complete my tasks for this sprint. I have added the backend implementation of both of my tasks (a timer in the buzzer game's screen and the usage of the music API in the buzzer game), but trying to connect them to the frontend caused crashes of which I have not been able to identify the precise causes. I also took a lot of time this week and during the break to study for a midterm on the 29th of April, which made it more difficult to spend extra time on testing and debugging for this sprint. I will make up for it in sprint 8.
+
+In my opinion, having such a long sprint made it more difficult to organise my work and find motivation to work regularly, which is why I am looking forward to going back to one-week sprints starting next sprint.
 
 ## Jiabao: 
 I had two tasks left for this (half-)sprint, the first one which was retrieving data from firebase to the scoreboard and fixing the image display problem in the scoreboard took me less time than planned, mainly because the image bug was fixed automatically with the data from firebase. 
