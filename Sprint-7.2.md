@@ -6,12 +6,17 @@ My teammates were very understanding with my work performance during Easter, and
 ## Laurynas:
 ...
 
-## Maxime: (DRAFT)
+## Maxime:
 This is related to my PR:  [Refactor Auth + Going Forward](https://github.com/MaximeZmt/SDP_2022-Vibester/pull/190)
 
 During this spring break sprint I've been continuing to rework the whole authentication process. There is still plenty of things that can be improved but now everything is working. I've completely removed the User Shared Preferences because I've remarked that it was not fitting for our app requirement and that it will not be stable for future development.
 Now it uses Firebase persistence mode with authentication and database. It means that once loaded, the database and authentication stay loaded even if the internet connection is lost.
 
+It took me way longer than seven hours, and the test coverage is low because it deals with firebase but major refactoring was needed.
+
+Next time I maybe should take a smaller task.
+
+Also to make life easier to my teammates I should break big PR into smaller ones
 
 
 ## Kamila: 
