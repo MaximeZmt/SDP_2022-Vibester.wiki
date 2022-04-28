@@ -17,8 +17,7 @@ I have managed to finish the tasks for this sprint. I have spent a little more t
 Even though it was a two week sprint, we had a nice communication in the team and we were able to help each other.
 
 ## Margaux: 
-
-I have added and merged the backend implementation of both of my tasks (a timer in the buzzer game's screen and the usage of the music API in the buzzer game), but trying to connect them to the frontend caused crashes of which I have not been able to identify the precise causes. I also took a lot of time this week and during the break to study for a midterm on the 29th of April, which made it more difficult to spend extra time on testing and debugging for this sprint. I will make up for it in the next sprint.
+I have added and merged the backend implementation of both of my tasks (a timer in the buzzer game's screen and the usage of the music API in the buzzer game), but trying to connect them to the frontend caused crashes of which I have not been able to identify the precise causes. I also took a lot of time this week and during the break to study for a midterm on the 29th of April, which made it more difficult to spend extra time on testing and debugging for this sprint. My teammates were very understanding of this and told me to take it easy, which I am grateful for. I will make up for it in the next sprint.
 
 In my opinion, having such a long sprint made it more difficult to organise my work and find motivation to work regularly, which is why I am looking forward to going back to one-week sprints starting next sprint.
 
@@ -28,4 +27,6 @@ My original second task was to find an API that gives the melody of a song and i
 I didn't have any problems related to actual implementation.
 
 ## Overall team:
-...
+This sprint went well for our team: we have all managed to merge some code and most of us have completely finished our sprint tasks. The communication between us was very good, even during the break. We have implemented user search and friend list, bettered the song download system, the scoreboard and the buzzer game, and started implementing a multiplayer online game mode.
+
+We have also discussed whether we wanted to continue with two-week sprints or switch back to one-week sprints going forward. We decided by majority that one-week sprints were better, because they allow for more flexible planning of smaller sprint tasks and because it is more motivating to have a clear deadline every week.
