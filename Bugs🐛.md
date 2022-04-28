@@ -8,3 +8,6 @@ You have to click two times in the user list to have the green check appears to 
 
 ### Loss of internet connection: Manage it 
 Manage different access to the app according whether it has internet connection or not, if it has loaded or not the db and the user profile
+
+### Disable Search User button when not logged in
+Currently need to click one time without being logged in to actualize the UI and disable the search user button in welcome screen when not logged in. This was a temporary fix in order to test that part. 
