@@ -18,7 +18,9 @@ Even though it was a two week sprint, we had a nice communication in the team an
 ...
 
 ## Jiabao: 
-...
+I had two tasks left for this (half-)sprint, the first one which was retrieving data from firebase to the scoreboard and fixing the image display problem in the scoreboard took me less time than planned, mainly because the image bug was fixed automatically with the data from firebase. 
+My original second task was to find an API that gives the melody of a song and implement it inside the lyric game, unfortunately, I couldn’t find a free one after spending more than 2h on it. After discussing this with my team, I changed my task to have a scoreboard for each playlist. 
+I didn't have any problems related to actual implementation.
 
 ## Overall team:
 ...
