@@ -4,7 +4,7 @@ This week I believe I made up for the break I took during Easter. I ended up wor
 My teammates were very understanding with my work performance during Easter, and very supportive when it came to helping.
 
 ## Laurynas:
-...
+This week I completed my big task, which was the start of the implementation of the multiplayer game. For now it just syncs up user emails that join the same room and displays them. Next week I will finish my smaller task that I did not have time to get around to this week and will continue working on the multiplayer mode. Also my team was helpful to fix some bugs so I'm grateful for that
 
 ## Maxime:
 This is related to my PR:  [Refactor Auth + Going Forward](https://github.com/MaximeZmt/SDP_2022-Vibester/pull/190)
