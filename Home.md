@@ -27,4 +27,8 @@ To Complete
 ### Coding Conventions
 * #### String.xml
 *We are currently cleaning our string.xml documents*
+
 Now all new String.xml should use the following convention: `nameOfActivity_purposeOfString`
+
+
+To Complete
