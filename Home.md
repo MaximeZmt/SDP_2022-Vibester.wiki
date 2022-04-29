@@ -7,8 +7,8 @@
 - [Sprint 5](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-5)
 - [Sprint 6](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-6) 
 - [Sprint 7](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7)
-- [Sprint 7.2](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-7.2) (Current)
-- [Sprint 8](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-8) (Next Week)
+- [Sprint 8](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-8) 
+- [Sprint 9](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-9) (Current)
 
 ### Bug List🐛
 - [🐛Click here to see the bug list 🐛](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Bugs%F0%9F%90%9B)
