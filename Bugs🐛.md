@@ -11,3 +11,15 @@ Manage different access to the app according whether it has internet connection 
 
 ### Disable Search User button when not logged in
 Currently need to click one time without being logged in to actualize the UI and disable the search user button in welcome screen when not logged in. This was a temporary fix in order to test that part. 
+
+### Party list
+Party room: mail list does not update in real time. Also If not logged in makes app crash.
+
+### Download multiple downloads
+Should not be possible to download same song at the same time.
+
+### Typing game crashed if not logged in
+Should not try updates score if not logged in
+
+### Check what happens if no internet connection
+Should not crash and always stays in safe state
