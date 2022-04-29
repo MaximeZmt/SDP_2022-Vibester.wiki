@@ -25,4 +25,6 @@ All our branch are named according the following convention:
 To Complete
 
 ### Coding Conventions
-To Complete
+* #### String.xml
+*We are currently cleaning our string.xml documents*
+Now all new String.xml should use the following convention: `nameOfActivity_purposeOfString`
