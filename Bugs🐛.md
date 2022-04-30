@@ -6,6 +6,9 @@ While playing the typing game in harder mode, I've noticed that the timer bar st
 ### Search User / friends features
 You have to click two times in the user list to have the green check appears to indicate that you are friends. In db, after one the changes are effective, but not in UI. -> maybe also think a way to remove friends ? 
 
+### Search User / friends features n.2
+The search bar is caps-sensitive. I don't think this is a good idea. (annoying for user)
+
 ### Loss of internet connection: Manage it 
 Manage different access to the app according whether it has internet connection or not, if it has loaded or not the db and the user profile
 
