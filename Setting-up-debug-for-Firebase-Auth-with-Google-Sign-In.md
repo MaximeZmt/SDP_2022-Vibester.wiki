@@ -1,3 +1,8 @@
+### Preliminary Notes
+/!\ **WARNINGS** Some emulator does not support Google SignIn. Indeed some are not supporting Google Play Services which are needed to use Google SignIn Features ! [Docs about it here](https://www.codewithhussain.com/2021/09/comgoogleandroidgmscommonapiapiexceptio.html)
+
+
+### Precedury to setup
 Here are the steps to follow if you want to debug/use the Google Sign-In feature if you build the application.
 
 - Open your project in android studio.
