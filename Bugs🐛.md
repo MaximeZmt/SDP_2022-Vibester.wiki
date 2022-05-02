@@ -1,5 +1,8 @@
 ## 🐛Bugs🐛
 
+### Profile Activity
+Currently shows generic images. Should make images from firebase unless empty whereas shows generic one.
+
 ### Typing game in harder mode
 While playing the typing game in harder mode, I've noticed that the timer bar start with red color, then goes to orange. Should be reversed. ?? 
 
