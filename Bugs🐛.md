@@ -27,5 +27,10 @@ Should not try updates score if not logged in
 ### Check what happens if no internet connection
 Should not crash and always stays in safe state
 
+
+
+
+# Solved
+
 [FIXED]### Search User / friends features
 You have to click two times in the user list to have the green check appears to indicate that you are friends. In db, after one the changes are effective, but not in UI. -> maybe also think a way to remove friends ? 
