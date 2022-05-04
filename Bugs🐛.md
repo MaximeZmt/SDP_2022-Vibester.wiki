@@ -1,5 +1,8 @@
 ## 🐛Bugs🐛
 
+### Friends List
+When loading for the first time at app boot, the friends check does not appear(for those which are already friends)
+
 ### Profile Activity
 Currently shows generic images. Should make images from firebase unless empty whereas shows generic one.
 
