@@ -1,5 +1,8 @@
 ## 🐛Bugs🐛
 
+### Skip game screen to ending screen
+Sometimes, when launching a typing or local buzzer game, the ending screen will immediately appear (instead of the game screen) with a message "Here are the stats for the player UNCONNECTED" (different than the expected hardcoded value). Happens seemingly at random and very rarely.
+
 ### Friends List
 When loading for the first time at app boot, the friends check does not appear(for those which are already friends)
 
