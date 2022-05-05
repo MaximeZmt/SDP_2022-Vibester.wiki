@@ -6,9 +6,6 @@ When loading for the first time at app boot, the friends check does not appear(f
 ### Profile Activity
 Currently shows generic images. Should make images from firebase unless empty whereas shows generic one.
 
-### Typing game in harder mode
-While playing the typing game in harder mode, I've noticed that the timer bar start with red color, then goes to orange. Should be reversed. ?? 
-
 ### Search User / friends features n.2
 The search bar is caps-sensitive. I don't think this is a good idea. (annoying for user)
 
@@ -37,3 +34,6 @@ Should not try updates score if not logged in
 
 [FIXED]### Download multiple downloads
 Should not be possible to download multiple songs at the same time.
+
+[FIXED]### Typing game in harder mode
+While playing the typing game in harder mode, I've noticed that the timer bar start with red color, then goes to orange. Should be reversed.
