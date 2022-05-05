@@ -21,9 +21,6 @@ Currently need to click one time without being logged in to actualize the UI and
 ### Party list
 Party room: mail list does not update in real time. Also If not logged in makes app crash.
 
-### Download multiple downloads
-Should not be possible to download same song at the same time.
-
 ### Check what happens if no internet connection
 Should not crash and always stays in safe state
 
@@ -37,3 +34,6 @@ You have to click two times in the user list to have the green check appears to 
 
 [FIXED]### Typing game crashed if not logged in
 Should not try updates score if not logged in
+
+[FIXED]### Download multiple downloads
+Should not be possible to download multiple songs at the same time.
