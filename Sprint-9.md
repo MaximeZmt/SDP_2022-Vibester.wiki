@@ -4,8 +4,8 @@ This week, I have worked on debugging some of the known bugs, documenting some o
 ## Laurynas:
 ...
 
-## Maxime: 
-...
+## Maxime: (DRAFT)
+The implementation of a QR code reader went mostly fine. The most challenging part was to get the best coverage knowing that it is nearly
 
 ## Kamila: 
 ...
