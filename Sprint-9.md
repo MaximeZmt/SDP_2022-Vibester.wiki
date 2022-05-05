@@ -2,7 +2,7 @@
 This week, I have worked on debugging some of the known bugs, documenting some of the ambiguous code and working on increasing the code quality. The biggest issue of the week for me was the frequent CI fails due to some fickle API calls. Another challenge I've faced was to allocate a task for myself with a proper amount of time, due to the fact that most of the remaining tasks or bugs are about Firebase, which I've heard already takes a while to learn.
 
 ## Laurynas:
-...
+This week I finished the image upload for the profile, due to CI issues it took longer than expected so I was not able to finish my second task which was to implement typing game on a multiplayer setting. I wouldn't say I encountered many issues coding, rounding the image was something new but overall the CI hampered my progress this week. Hoping next week will be better with that and I will catch up with the task I did not finish this week
 
 ## Maxime:
 The implementation of a QR code reader went mostly fine. The most challenging part was to get the best coverage knowing that it is nearly impossible to mock the camera.
