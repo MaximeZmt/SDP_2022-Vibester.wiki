@@ -4,8 +4,10 @@ This week, I have worked on debugging some of the known bugs, documenting some o
 ## Laurynas:
 ...
 
-## Maxime: (DRAFT)
-The implementation of a QR code reader went mostly fine. The most challenging part was to get the best coverage knowing that it is nearly
+## Maxime:
+The implementation of a QR code reader went mostly fine. The most challenging part was to get the best coverage knowing that it is nearly impossible to mock the camera.
+Then I had some problem with the CI, some test that I didn't write was not working anymore. It made me lose a lot of time.
+Finally I've done some bugfix to correct crashing while playing typing game when not authenticated.
 
 ## Kamila: 
 ...
