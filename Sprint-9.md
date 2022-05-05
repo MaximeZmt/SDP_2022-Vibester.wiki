@@ -1,5 +1,5 @@
 ## Arda: 
-...
+This week, I have worked on debugging some of the known bugs, documenting some of the ambiguous code and working on increasing the code quality. The biggest issue of the week for me was the frequent CI fails due to some fickle API calls. Another challenge I've faced was to allocate a task for myself with a proper amount of time, due to the fact that most of the remaining tasks or bugs are about Firebase, which I've heard already takes a while to learn.
 
 ## Laurynas:
 ...
