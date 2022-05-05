@@ -13,7 +13,7 @@ Finally I've done some bugfix to correct crashing while playing typing game when
 ...
 
 ## Margaux: 
-...
+My tasks went well this week, much better than last sprint! I managed to connect the game manager to the local buzzer screen: it can now play songs and display their title in the answer card, and switches to a new song everytime an answer is given. I had no particular blockers when programming, and I also managed to make the emulator work reliably by recreating a device. However, the CI sometimes fails on code of activities that are not mine, which is very confusing.
 
 ## Jiabao: 
 My tasks this sprint went more or less smoothly, the only issue I had is in one of my PR: the checks on CI failed because a view cannot be found. However, when I run them locally, all the tests pass. I spent some time trying to understand what was going on, luckily, my teammate helped me solve the problem. 
