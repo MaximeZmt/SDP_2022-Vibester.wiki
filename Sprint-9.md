@@ -10,7 +10,9 @@ Then I had some problem with the CI, some test that I didn't write was not worki
 Finally I've done some bugfix to correct crashing while playing typing game when not authenticated.
 
 ## Kamila: 
-...
+I managed to do all my tasks this week. The major ones include saving the score after the game in the database and correct functionality of adding friends. I have also performed small bug and UI fixes to make the app look/work better.
+I did not encounter any severe problems/blockage.
+Team was very helpful in reviews and sharing opinions on one problems!
 
 ## Margaux: 
 My tasks went well this week, much better than last sprint! I managed to connect the game manager to the local buzzer screen: it can now play songs and display their title in the answer card, and switches to a new song everytime an answer is given. I had no particular blockers when programming, and I also managed to make the emulator work reliably by recreating a device. However, the CI sometimes fails on code of activities that are not mine, which is very confusing.
