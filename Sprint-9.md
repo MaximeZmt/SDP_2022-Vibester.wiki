@@ -22,4 +22,4 @@ My tasks this sprint went more or less smoothly, the only issue I had is in one 
 I also encountered another weird thing which is if I use string.xml the lines were considered non-tested, but if I use hard-coded strings, it was not the case.
 
 ## Overall team:
-...
+This week, our overall progress was rather smooth, except for some CI issues. Most of us got a good amount of work done, and we helped each other clear questions. We noticed various bugs and made a bug list which is being updated actively, and is being treated actively as well. Overall, our teamwork was great.
