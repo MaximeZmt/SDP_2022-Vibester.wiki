@@ -16,6 +16,7 @@
 
 ### Project Documentation
 - [Setup Google SignIn for debug purpose](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Setting-up-debug-for-Firebase-Auth-with-Google-Sign-In)
+- [Emulator Settings](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Emulator-Setup-for-Tests)
 
 ### Github Conventions
 * #### Branch Naming Convention
