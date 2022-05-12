@@ -10,7 +10,9 @@ I encountered an issue with the CI that my other teammates have also encountered
 ...
 
 ## Kamila: 
-...
+I have successfully finished my tasks for this week. I have did the changes in the UI: navigation bar for the app, and the intenal changes: mocking, fixing layouts and tests. The tasks took more time than expected, especially fragments since I needed to learn how they operate.
+
+I have not encountered any severe issues, all was good.
 
 ## Margaux: 
 I finished all my tasks this week, making sure to start them as early as possible to plan for the likely CI issues. Adding the album artwork on the Buzzer Game's answer card and the score to the Typing Game UI was easy and went smoothly. My other tasks (score tie management, GameManager refactoring, and improving the Buzzer Game's coverage) were more challenging but also very fun! However, I had to make a lot of unrelated changes to avoid the CI failing random tests, which took a lot of time. 
