@@ -7,7 +7,9 @@ I encountered an issue with the CI that my other teammates have also encountered
 ...
 
 ## Maxime: 
-...
+This week I've spent a lot of time reworking some test to make them more stable. Meaning changing their order of execution, refactoring their size and so on. I've also reworked intent fireing to regroup them into a generic function.
+
+I've exprerienced many issues with the CI and test that I didn't even touch were failing.
 
 ## Kamila: 
 I have successfully finished my tasks for this week. I have did the changes in the UI: navigation bar for the app, and the intenal changes: mocking, fixing layouts and tests. The tasks took more time than expected, especially fragments since I needed to learn how they operate.
