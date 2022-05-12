@@ -1,5 +1,7 @@
 ## Arda: 
-...
+This week I encountered a very unfortunate issue, for some reason all my app broke on Android Studio while it was still working on the emulator. This caused me to discard all of my progress of about 1h of coding, took me an extra 20m to make up for it (AS was still complaining even though all my changes were changed to comments, had to git reset). Apart from that, most of my time this week was spent understanding some interactions between different game managers and classes so that I could implement the offline mode. As some changes I made are dependent on those that I have yet to finish, most of my code is commented.
+
+I encountered an issue with the CI that my other teammates have also encountered from what I've heard.
 
 ## Laurynas:
 ...
