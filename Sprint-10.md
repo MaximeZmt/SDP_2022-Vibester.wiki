@@ -4,7 +4,9 @@ This week I encountered a very unfortunate issue, for some reason all my app bro
 I encountered an issue with the CI that my other teammates have also encountered from what I've heard.
 
 ## Laurynas:
-...
+This week I had a lot of issues with the CI with some tests failing on the CI and failing locally, I had no idea why did happen and had to resort to commenting those tests out. I implemented change profile picture but due to CI problems this took way too long and I was not able to finish my task. I was pretty bad this week and I won't use the CI as an excuse. I should've done more. 
+
+Next week I'll redeem myself.
 
 ## Maxime: 
 This week I've spent a lot of time reworking some test to make them more stable. Meaning changing their order of execution, refactoring their size and so on. I've also reworked intent fireing to regroup them into a generic function.
