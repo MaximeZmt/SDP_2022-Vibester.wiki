@@ -27,4 +27,6 @@ All in all, although I experienced some very frustrating CI issues, I am happy w
 I finished all my tasks except the mocking API call, I have already worked more than 5h on it, but haven't managed to make it works yet, I will continue in the next sprint. My other tasks went more or less smoothly, even though some were harder than I thought, and took me more time than planned, but I was happy that I finished them.
 
 ## Overall team:
-...
+This week the team worked a lot on the internal fixes/changes: improving test, refactoring code, fixing some bugs. There were improvements in the user interface: better profile info, better navigation in the app, ability to change the profile picture. Team encountered problems with CI, some unstable tests started failing even though they were okay before. We managed to fix the problems, but it took a lot of time for each of us.
+
+All in all, I think we improved the application and worked well this week.
