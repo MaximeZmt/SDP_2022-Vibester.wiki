@@ -11,7 +11,7 @@
 - [Sprint 9](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-9) 
 - [Sprint 10](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-10) 
 - [Sprint 11](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-11) (Current)
-- Sprint 12
+- [Sprint 12](https://github.com/MaximeZmt/SDP_2022-Vibester/wiki/Sprint-12) (Future)
 - Sprint 13 ???
 
 ### Bug List🐛
