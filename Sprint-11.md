@@ -13,7 +13,9 @@ I've also made multiple attempts to fix the CI when our coverage dropped to 0% f
 ...
 
 ## Margaux: 
-...
+This week, I was mostly able to finish my tasks. Transferring the player names and scores through an intent ended up being much more difficult than I planned, since it also required me to update a lot of previous tests which used the intent. 
+
+I also had some issues with adding a "skip song" button to game layouts (constraints sometimes behaved weirdly and would not let me add new elements without moving others around on its own) though I was able to solve this problem in the end. I modified the buzzer game layout and decided to leave the other modes' layouts as is to work on them next sprint instead.
 
 ## Jiabao: 
 I finished my tasks for this sprint, one task took me longer than the planning but I also did some extra refactoring. I had a wired problem with lint in CI, with the help of my teammates we found that it was because I had updated the build/Gradle.
