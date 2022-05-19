@@ -1,5 +1,5 @@
 ## Arda: 
-This week I was able to finish my task. I stumbled upon a different bug which I noted down in the list, and my friends were helpful to test this bug on their side as well. The CI was incredibly uncooperative this week, and has given me its own share of issues as well.
+This week I was able to finish my task. I stumbled upon a different bug which I noted down in the list, and my friends were helpful to test this bug on their side as well. The CI was incredibly uncooperative this week, and has given me its own share of issues.
 
 ## Laurynas:
 ...
