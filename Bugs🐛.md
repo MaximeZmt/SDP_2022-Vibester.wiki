@@ -27,7 +27,9 @@ Party room: mail list does not update in real time. Also If not logged in makes 
 ### Check what happens if no internet connection
 Should not crash and always stays in safe state
 
-
+### Buzzer game plays skips every other song(i.e 2nd, 4th, 6th, etc)
+![image](https://user-images.githubusercontent.com/56564089/169322314-888935cf-0bd2-4edf-98a0-ae394d86ef16.png)
+Example logs above. Look at the lines with "I'M ONLINEEEEEEEEEEEEEEEEE", between 2nd and 3rd songs and 4th and 5th songs there is no space, i.e they happen sequentially with no game in between.
 
 
 # Solved
