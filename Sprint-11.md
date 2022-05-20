@@ -23,4 +23,4 @@ I also had some issues with adding a "skip song" button to game layouts (constra
 I finished my tasks for this sprint, one task took me longer than the planning but I also did some extra refactoring. I had a wired problem with lint in CI, with the help of my teammates we found that it was because I had updated the build/Gradle.
 
 ## Overall team:
-...
+The overall team performed really well, we helped each other and most of us completed all of our task. We had a few problems with the CI and codeclimate, for example the latter dropping our test coverage to 0%
