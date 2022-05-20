@@ -10,7 +10,9 @@ This week I've been able to implement my tasks without too much problem. Now the
 I've also made multiple attempts to fix the CI when our coverage dropped to 0% for no reason.
 
 ## Kamila: 
-...
+This week I was able to finish my tasks. One of my task was to do fragment for profileActviity, but I have encountered some issues due to our implementation. I have not finished this part, and will continue next week.
+
+I had issues with CI failing as the whole team.
 
 ## Margaux: 
 This week, I was mostly able to finish my tasks. Transferring the player names and scores through an intent ended up being much more difficult than I planned, since it also required me to update a lot of previous tests which used the intent. 
