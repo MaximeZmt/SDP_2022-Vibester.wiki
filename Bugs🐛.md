@@ -1,5 +1,8 @@
 ## 🐛Bugs🐛
 
+### Google signin
+When connecting with google sign in, even if account already exists, always recreate a new username
+
 ### Gameending screen unconnected
 Sometimes (have to see exactly when), but when playing typing games, show at the end: Unconnected player whereas I am connected
 
