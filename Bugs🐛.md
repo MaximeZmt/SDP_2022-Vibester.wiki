@@ -34,6 +34,8 @@ Should not crash and always stays in safe state
 ![image](https://user-images.githubusercontent.com/56564089/169322314-888935cf-0bd2-4edf-98a0-ae394d86ef16.png)
 Example logs above. Look at the lines with "I'M ONLINEEEEEEEEEEEEEEEEE", between 2nd and 3rd songs and 4th and 5th songs there is no space, i.e they happen sequentially with no game in between.
 
+### Personalized artist
+On the ending screen of a game played with a non-default artist, the name of the artist is not displayed and the screen shows "PERSONALIZED ARTIST" instead.
 
 # Solved
 
