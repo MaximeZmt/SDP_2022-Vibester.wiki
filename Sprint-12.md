@@ -2,7 +2,7 @@
 ...
 
 ## Laurynas:
-...
+This week I built on the online game and merged, had some troubles with the CI with random tests failing. Next to that, I implemented a reset password feature, that took me at least 10 attempts on the CI to pass eventough everything was fine locally. Next week I'll have time to put some finishing touches on the online game but the base is there
 
 ## Maxime: 
 This week I've done refactor of the profile picture. Now the whole app is using the same profile picture everywhere. I had a lot of problem with the CI test that were passing locally but not online. I've lost approximately one afternoon running the ci again and again. Then on the second part it went more smoothly and I've implemented the option of playing the game with the downloaded song. Overall this last sprint went well but we are still slowed a lot with the CI. 
