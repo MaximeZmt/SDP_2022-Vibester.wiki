@@ -13,7 +13,8 @@ This week I finished converting Scoreboard and SearchUser to fragments, worked o
 ...
 
 ## Jiabao: 
-...
+Besides my tasks for this sprint, I also helped my teammate with the download feature at the end of a game. I didn't have any problems related to my implementation but I spent a lot of time re-running the CI, which was quite time-consuming.
+
 
 ## Overall team:
 ...
