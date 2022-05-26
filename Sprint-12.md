@@ -8,8 +8,7 @@
 This week I've done refactor of the profile picture. Now the whole app is using the same profile picture everywhere. I had a lot of problem with the CI test that were passing locally but not online. I've lost approximately one afternoon running the ci again and again. Then on the second part it went more smoothly and I've implemented the option of playing the game with the downloaded song. Overall this last sprint went well but we are still slowed a lot with the CI. 
 
 ## Kamila: 
-...
-
+This week I finished converting Scoreboard and SearchUser to fragments, worked on the UI and did a separate pr fixing fragment implemenation. I have started converting Profile to fragments but I got stuck with our current implementation. I will fix it for the next sprint.
 ## Margaux: 
 ...
 
