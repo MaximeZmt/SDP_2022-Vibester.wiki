@@ -37,6 +37,10 @@ Should not crash and always stays in safe state
 ![image](https://user-images.githubusercontent.com/56564089/169322314-888935cf-0bd2-4edf-98a0-ae394d86ef16.png)
 Example logs above. Look at the lines with "I'M ONLINEEEEEEEEEEEEEEEEE", between 2nd and 3rd songs and 4th and 5th songs there is no space, i.e they happen sequentially with no game in between.
 
+### ONLINE BUZZER
+app crashes when the game is already started.
+end game screen is not the same for all players.
+
 # Solved
 
 [FIXED]### Search User / friends features
