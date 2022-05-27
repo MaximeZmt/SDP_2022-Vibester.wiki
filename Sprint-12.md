@@ -1,5 +1,5 @@
 ## Arda: 
-...
+This week I was able to partially complete my task due to the help of my teammates. As I've got 3 midterms next week, I had not much time to work on this project, and Jiabao has helped me with some of my workload. The CI was still an issue, and it took me roughly 2 hours to make it work overall. The changes we've made to the code also allowed us to test some parts of the downloading functionality which wasn't tested before. And overall, this week was a great sprint for me with the help of my friends.
 
 ## Laurynas:
 This week I built on the online game and merged, had some troubles with the CI with random tests failing. Next to that, I implemented a reset password feature, that took me at least 10 attempts on the CI to pass eventough everything was fine locally. Next week I'll have time to put some finishing touches on the online game but the base is there
