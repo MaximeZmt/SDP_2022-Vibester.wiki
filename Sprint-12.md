@@ -20,4 +20,4 @@ Besides my tasks for this sprint, I also helped my teammate with the download fe
 
 
 ## Overall team:
-...
+Despite the fact that we are all very busy with other projects and exams at the end of the semester, we managed to finish most of the tasks with the help of each other. We had problems with CI as usual, but this time there was a bug coming from our side, after fixing that, later PRs went more smoothly.
