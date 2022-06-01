@@ -3,7 +3,7 @@
 ### Game Setup when click "proceed"
 Game Setup when click "proceed" to start the game goes directly to the game ending. It happens to me a few time, only on the emulator. I may suspect a timeout on the API that result into that. I didn't get the time to dig further the error.
 
-### Google signin
+### Google signing (https://github.com/MaximeZmt/SDP_2022-Vibester/pull/360)
 When connecting with google sign in, even if account already exists, always recreate a new username
 
 ### Gameending screen unconnected
