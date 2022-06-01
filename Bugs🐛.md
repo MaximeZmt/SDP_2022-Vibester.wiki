@@ -15,7 +15,7 @@ Sometimes, when launching a typing or local buzzer game, the ending screen will 
 ### Friends List
 When loading for the first time at app boot, the friends check does not appear(for those which are already friends)
 
-### Profile Activity
+### Profile Activity (https://github.com/MaximeZmt/SDP_2022-Vibester/pull/360)
 Currently shows generic images. Should make images from firebase unless empty whereas shows generic one.
 
 ### Search User / friends features n.2
