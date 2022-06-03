@@ -39,3 +39,6 @@ Valid until: Monday, 19 December 2050
 ----
 
 - Finally copy the above SHA1 or SHA256 into the SHA certificate section of the app: [here](https://console.firebase.google.com/project/vibester-sdp/settings/general/android:ch.sdp.vibester)
+
+### Generate For Release
+Get the SHA-1 following this tutorial: https://stackoverflow.com/questions/34933380/sha1-key-for-debug-release-android-studio-mac-how-to-generate-sha1-release-k
