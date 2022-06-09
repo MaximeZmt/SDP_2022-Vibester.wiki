@@ -18,7 +18,7 @@ When loading for the first time at app boot, the friends check does not appear(f
 ### Profile Activity (https://github.com/MaximeZmt/SDP_2022-Vibester/pull/360)
 Currently shows generic images. Should make images from firebase unless empty whereas shows generic one.
 
-### Search User / friends features n.2
+### Search User / friends features n.2 (closed)
 The search bar is caps-sensitive. I don't think this is a good idea. (annoying for user)
 Note: not sure there is an easy fix, firebase doesn't support [this](https://stackoverflow.com/questions/38590937/firebase-query-methods-startat-taking-case-sensitive-parameters) idea. One solution could be storing all the usernames in lowercases along with the actual names, but this only supports lowercase search.
 
