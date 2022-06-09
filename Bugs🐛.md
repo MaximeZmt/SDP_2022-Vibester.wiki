@@ -20,6 +20,7 @@ Currently shows generic images. Should make images from firebase unless empty wh
 
 ### Search User / friends features n.2
 The search bar is caps-sensitive. I don't think this is a good idea. (annoying for user)
+Note: not sure there is an easy fix, firebase doesn't support [this](https://stackoverflow.com/questions/38590937/firebase-query-methods-startat-taking-case-sensitive-parameters) idea. One solution could be storing all the usernames in lowercases along with the actual names, but this only supports lowercase search.
 
 ### Loss of internet connection: Manage it 
 Manage different access to the app according whether it has internet connection or not, if it has loaded or not the db and the user profile
